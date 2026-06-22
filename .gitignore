@@ -1,0 +1,13 @@
+.env
+.venv/
+.idea/
+logs/
+output/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+
+# 可选：如果 doc 里是隐私资料，也忽略
+doc/
